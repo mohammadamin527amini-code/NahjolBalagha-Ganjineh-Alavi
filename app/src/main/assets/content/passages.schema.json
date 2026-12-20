@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "notice": "Template only. Populate only with verified, licensed content.",
+  "passages": [
+    {
+      "id": "khutba_1",
+      "category": "خطبه‌ها",
+      "number": 1,
+      "title": "عنوان",
+      "arabic": "النص العربي",
+      "persian": "ترجمه فارسی مجاز",
+      "arabicAudioPath": null,
+      "persianAudioPath": null,
+      "sourceEdition": "نام نسخه و مشخصات چاپ",
+      "rightsNote": "مرجع و محدوده مجوز"
+    }
+  ]
+}
